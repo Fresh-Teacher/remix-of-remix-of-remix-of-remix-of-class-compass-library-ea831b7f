@@ -1,0 +1,93 @@
+[
+  {
+    "capability": "code",
+    "source": "GitHub main at cb263a2",
+    "outcome": "import",
+    "status": "verified",
+    "next_action": "None; imported source, public endpoint checks, 93 passing tests and representative desktop/phone browsing verified"
+  },
+  {
+    "capability": "schema",
+    "source": "No database calls or schema detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "records",
+    "source": "Bundled public document, radio and movie catalogs",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "None; imported source, public endpoint checks, 93 passing tests and representative desktop/phone browsing verified"
+  },
+  {
+    "capability": "auth identities",
+    "source": "No sign-in or user accounts detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "authorization",
+    "source": "Read-only public provider endpoints with allowlists",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "None; imported source, public endpoint checks, 93 passing tests and representative desktop/phone browsing verified"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Source assets and pinned public GitHub assets",
+    "outcome": "preserve",
+    "status": "partial",
+    "next_action": "Packaged assets copied; representative entrance, class artwork and PDF render verified; exhaustive remote media availability not audited"
+  },
+  {
+    "capability": "external providers",
+    "source": "GitHub catalogs, radio streams, video streams, TMDB, AdSense and WhatsApp",
+    "outcome": "preserve",
+    "status": "partial",
+    "next_action": "Radio playback advanced on desktop and phone; television stream displayed a frame but sustained advancement/pause remains unverified; TMDB key form was skipped"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "/api/public/movie-data, /api/public/test-document, /sitemap.xml",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "None; imported source, public endpoint checks, 93 passing tests and representative desktop/phone browsing verified"
+  },
+  {
+    "capability": "callbacks and webhooks",
+    "source": "None detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "schedules",
+    "source": "Offline maintenance scripts only; no runtime schedules detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "secrets",
+    "source": "TMDB_API_KEY",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "TMDB key entry was declined; remote TMDB metadata is unavailable until supplied securely"
+  },
+  {
+    "capability": "cutover",
+    "source": "Source canonical domain and external callers",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Publish and configure the new public address when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "Library entrance, class navigation, search, radio and FreshFlix",
+    "outcome": "verify",
+    "status": "partial",
+    "next_action": "Representative browsing/search/reader verified; all routes and remote streams were not exhaustively tested"
+  }
+]
